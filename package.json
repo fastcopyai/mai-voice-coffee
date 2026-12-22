@@ -1,0 +1,16 @@
+{
+  "name": "mai-voice-coffee",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mai: an AI phone line for a Vietnamese coffee roaster, on Twilio ConversationRelay + Cloudflare Workers + Gemini",
+  "scripts": {
+    "test": "node --test test/unit.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.176.2",
+    "ws": "^8.18.0"
+  }
+}
